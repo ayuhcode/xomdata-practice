@@ -4,26 +4,26 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 
 <!-- xomdata:stats:start -->
 
-**60** problems solved on [Xom Data](https://xomdata.com/practice).
+**70** problems solved on [Xom Data](https://xomdata.com/practice).
 
 | Topic | &nbsp;&nbsp;&nbsp;Easy&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;Medium&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;Hard&nbsp;&nbsp;&nbsp; | Nightmare | &nbsp;&nbsp;Total&nbsp;&nbsp; |
 |---|:---:|:---:|:---:|:---:|:---:|
-| SQL | 30 | 22 | 8 | 0 | 60 |
+| SQL | 40 | 22 | 8 | 0 | 70 |
 
 **Recently solved**
 
-- [hard-cohort-001](https://xomdata.com/practice/hard-cohort-001) · Hard · 2026-08-26
-- [hard-yoy-001](https://xomdata.com/practice/hard-yoy-001) · Hard · 2026-08-26
-- [hard-recursive-001](https://xomdata.com/practice/hard-recursive-001) · Hard · 2026-08-24
-- [medium-join-029](https://xomdata.com/practice/medium-join-029) · Medium · 2026-08-23
-- [medium-groupby-080](https://xomdata.com/practice/medium-groupby-080) · Medium · 2026-08-18
-- [medium-join-076](https://xomdata.com/practice/medium-join-076) · Medium · 2026-08-11
-- [hard-percentile-001](https://xomdata.com/practice/hard-percentile-001) · Hard · 2026-08-10
-- [hard-pivot-001](https://xomdata.com/practice/hard-pivot-001) · Hard · 2026-08-09
-- [hard-frame-001](https://xomdata.com/practice/hard-frame-001) · Hard · 2026-08-09
-- [hard-hierarchical-001](https://xomdata.com/practice/hard-hierarchical-001) · Hard · 2026-08-09
+- [easy-like-003](https://xomdata.com/practice/easy-like-003) · Easy · 2026-12-20
+- [easy-like-002](https://xomdata.com/practice/easy-like-002) · Easy · 2026-12-20
+- [easy-length-001](https://xomdata.com/practice/easy-length-001) · Easy · 2026-12-20
+- [easy-leftjoin-003](https://xomdata.com/practice/easy-leftjoin-003) · Easy · 2026-12-20
+- [easy-leftjoin-002](https://xomdata.com/practice/easy-leftjoin-002) · Easy · 2026-12-20
+- [easy-leftjoin-001](https://xomdata.com/practice/easy-leftjoin-001) · Easy · 2026-12-20
+- [easy-join-007](https://xomdata.com/practice/easy-join-007) · Easy · 2026-12-20
+- [easy-join-006](https://xomdata.com/practice/easy-join-006) · Easy · 2026-12-20
+- [easy-join-005](https://xomdata.com/practice/easy-join-005) · Easy · 2026-12-20
+- [easy-join-004](https://xomdata.com/practice/easy-join-004) · Easy · 2026-12-20
 
-_Synced 60 solutions · last update 2026-12-19_
+_Synced 70 solutions · last update 2026-12-20_
 
 <!-- xomdata:stats:end -->
 

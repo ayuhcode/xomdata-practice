@@ -58,5 +58,15 @@
   "practice/sql/medium/medium-join-029/solution.sql": "4e56f251c9fee19c8cc179367185da309e264c01b13591689c59b05f5298a1a0",
   "practice/sql/hard/hard-recursive-001/solution.sql": "7908c05bef581bc683dc867992e297d0dcc91bfb668de27a25577a47e3944f69",
   "practice/sql/hard/hard-yoy-001/solution.sql": "84597a735da83e8c8c24c08240fc3fb72bc91dcc0f0eae5d75ad7a0300032936",
-  "practice/sql/hard/hard-cohort-001/solution.sql": "3e66abeddb56118a2ed0ebbbf4f6b53c2f570361c41f73c210d6a6fff31b6921"
+  "practice/sql/hard/hard-cohort-001/solution.sql": "3e66abeddb56118a2ed0ebbbf4f6b53c2f570361c41f73c210d6a6fff31b6921",
+  "practice/sql/easy/easy-join-004/solution.sql": "6885beb0ed801d93a1d78f18e4545a5161e700c0bebfa053bf2f8d38ad7d0a33",
+  "practice/sql/easy/easy-join-005/solution.sql": "e15681d2ecd63405e301fa492683e28b932e07383ef56caf3e32e6f14d6dca29",
+  "practice/sql/easy/easy-join-006/solution.sql": "34f1d2b944a68bf39d4ab7376dc49fa0cf3daba3559bdd4116698541cec48f56",
+  "practice/sql/easy/easy-join-007/solution.sql": "316cb1de0a35ce7e4f19a9e2f3684e054b3fddb12b452af10fd9880b08aa48a0",
+  "practice/sql/easy/easy-leftjoin-001/solution.sql": "2bb251cddf1791e30c7227ba2b8984a60b750c99faab7bf5ecba8dea2d3c07f6",
+  "practice/sql/easy/easy-leftjoin-002/solution.sql": "c52ab75fd94413f07075900fea27e18bcea112c1ce7db0c19c4d9bedb994b63d",
+  "practice/sql/easy/easy-leftjoin-003/solution.sql": "68e934847d86976b8e31769ff50727c598ae079a3fe46b387266b604fda3416e",
+  "practice/sql/easy/easy-length-001/solution.sql": "5ff12703fa097c39bf12de9ceaec5deaac85cc7c2fb837a169b6353b70441044",
+  "practice/sql/easy/easy-like-002/solution.sql": "dad7d527a7c729b066d1d1d0b51278c57997c6b792e96109aa0aa4714b5c0438",
+  "practice/sql/easy/easy-like-003/solution.sql": "e3f849d57f612944062560ed7a75e5f5a1c0da1f71afa0a3b0f21d65ec4a6852"
 }
