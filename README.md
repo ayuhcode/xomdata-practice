@@ -4,26 +4,26 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 
 <!-- xomdata:stats:start -->
 
-**70** problems solved on [Xom Data](https://xomdata.com/practice).
+**83** problems solved on [Xom Data](https://xomdata.com/practice).
 
 | Topic | &nbsp;&nbsp;&nbsp;Easy&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;Medium&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;Hard&nbsp;&nbsp;&nbsp; | Nightmare | &nbsp;&nbsp;Total&nbsp;&nbsp; |
 |---|:---:|:---:|:---:|:---:|:---:|
-| SQL | 40 | 22 | 8 | 0 | 70 |
+| SQL | 52 | 22 | 9 | 0 | 83 |
 
 **Recently solved**
 
-- [easy-like-003](https://xomdata.com/practice/easy-like-003) · Easy · 2026-12-20
-- [easy-like-002](https://xomdata.com/practice/easy-like-002) · Easy · 2026-12-20
-- [easy-length-001](https://xomdata.com/practice/easy-length-001) · Easy · 2026-12-20
-- [easy-leftjoin-003](https://xomdata.com/practice/easy-leftjoin-003) · Easy · 2026-12-20
-- [easy-leftjoin-002](https://xomdata.com/practice/easy-leftjoin-002) · Easy · 2026-12-20
-- [easy-leftjoin-001](https://xomdata.com/practice/easy-leftjoin-001) · Easy · 2026-12-20
-- [easy-join-007](https://xomdata.com/practice/easy-join-007) · Easy · 2026-12-20
-- [easy-join-006](https://xomdata.com/practice/easy-join-006) · Easy · 2026-12-20
-- [easy-join-005](https://xomdata.com/practice/easy-join-005) · Easy · 2026-12-20
-- [easy-join-004](https://xomdata.com/practice/easy-join-004) · Easy · 2026-12-20
+- [medium-cohort-003](https://xomdata.com/practice/medium-cohort-003) · Easy · 2026-12-22
+- [medium-monetary-001](https://xomdata.com/practice/medium-monetary-001) · Easy · 2026-12-22
+- [easy-andor-001](https://xomdata.com/practice/easy-andor-001) · Easy · 2026-12-22
+- [easy-replace-001](https://xomdata.com/practice/easy-replace-001) · Easy · 2026-12-22
+- [easy-orderby-003](https://xomdata.com/practice/easy-orderby-003) · Easy · 2026-12-22
+- [easy-orderby-002](https://xomdata.com/practice/easy-orderby-002) · Easy · 2026-12-22
+- [easy-notlike-001](https://xomdata.com/practice/easy-notlike-001) · Easy · 2026-12-22
+- [easy-not-001](https://xomdata.com/practice/easy-not-001) · Easy · 2026-12-22
+- [easy-min-001](https://xomdata.com/practice/easy-min-001) · Easy · 2026-12-22
+- [easy-max-002](https://xomdata.com/practice/easy-max-002) · Easy · 2026-12-22
 
-_Synced 70 solutions · last update 2026-12-20_
+_Synced 83 solutions · last update 2026-12-22_
 
 <!-- xomdata:stats:end -->
 

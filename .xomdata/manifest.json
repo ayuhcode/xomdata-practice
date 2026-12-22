@@ -68,5 +68,18 @@
   "practice/sql/easy/easy-leftjoin-003/solution.sql": "68e934847d86976b8e31769ff50727c598ae079a3fe46b387266b604fda3416e",
   "practice/sql/easy/easy-length-001/solution.sql": "5ff12703fa097c39bf12de9ceaec5deaac85cc7c2fb837a169b6353b70441044",
   "practice/sql/easy/easy-like-002/solution.sql": "dad7d527a7c729b066d1d1d0b51278c57997c6b792e96109aa0aa4714b5c0438",
-  "practice/sql/easy/easy-like-003/solution.sql": "e3f849d57f612944062560ed7a75e5f5a1c0da1f71afa0a3b0f21d65ec4a6852"
+  "practice/sql/easy/easy-like-003/solution.sql": "e3f849d57f612944062560ed7a75e5f5a1c0da1f71afa0a3b0f21d65ec4a6852",
+  "practice/sql/hard/hard-gapfill-001/solution.sql": "de85fa6ff1789ee9d66bf9d2853018d702853394d26fd7405e70dada822ff0d1",
+  "practice/sql/easy/easy-like-004/solution.sql": "8de917e8beac74fe365a5b9f18b584bfffc16c4e7a70ee80c73b41706ae7d899",
+  "practice/sql/easy/easy-lower-001/solution.sql": "2f91ea3425e6b9b2296d2ea4bf0cb24c71059c3ea1d57eaeb3eb355c71d5d5c4",
+  "practice/sql/easy/easy-max-002/solution.sql": "c84c5938687d912ddee60b15d3581557434f686d9d62e47ac13f5165cdae408c",
+  "practice/sql/easy/easy-min-001/solution.sql": "0149395a6d91b8e2b5e6c28342128175828b14ae690f359cac346a6275c7c7c1",
+  "practice/sql/easy/easy-not-001/solution.sql": "0522d0fa069bf58f41a687130d96c3da311dac5091716517d264ffecf7a676c9",
+  "practice/sql/easy/easy-notlike-001/solution.sql": "46fc0e6ecda794737f3aea98c4c2694720764a249d114d2730b02b588c1667cd",
+  "practice/sql/easy/easy-orderby-002/solution.sql": "4e11d8a7346d3b3cc5beffa1d74754f93eac54fca5f1a320d217e07618ec1605",
+  "practice/sql/easy/easy-orderby-003/solution.sql": "a20203551df15fa73e9f82d2434b5e0f7909f8cf75fb4c403d307f3ea972e28f",
+  "practice/sql/easy/easy-replace-001/solution.sql": "2564e7d9eac3ecc4b6b645a7e557d8fc74e6734fdce0ac483c0f5f558c405b12",
+  "practice/sql/easy/easy-andor-001/solution.sql": "5b602570c97719de571d8c02cbcc333da5141571e9b3ea016552963faf5781f7",
+  "practice/sql/easy/medium-monetary-001/solution.sql": "fae087a74cb606654330dae9a29b288b3a30087985f5a295564a7001f90a1e3a",
+  "practice/sql/easy/medium-cohort-003/solution.sql": "ee1f04582896a4f4de3213298f14b718dbfe52962f42f561ba1a4432f16026a1"
 }
